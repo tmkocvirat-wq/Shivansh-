@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The Little Explorers is a mini learning academy in Arya Nagar, Moti Chowk, Khagaul, Patna, offering school-subject learning and creative activities for children from Pre-Nursery to Class 5.">
+  <meta name="theme-color" content="#5b4bc4">
+  <title>The Little Explorers | Mini Learning Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--purple:#5b4bc4;--purple-dark:#40338f;--blue:#55b8f5;--yellow:#ffd166;--mint:#83d9b2;--ink:#243047;--muted:#657087;--cream:#fffdf7;--white:#fff;--line:#eceaf5;--shadow:0 16px 45px rgba(47,43,105,.10)}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Nunito,Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+    a{color:inherit;text-decoration:none} img{max-width:100%} .container{width:min(1140px,92%);margin:auto}
+    .topbar{background:var(--purple-dark);color:white;text-align:center;padding:8px 12px;font-size:13px;font-weight:800;letter-spacing:.3px}
+    header{position:sticky;top:0;z-index:50;background:rgba(255,253,247,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:11px;font-family:Poppins,sans-serif;font-weight:800;line-height:1.1}
+    .logo{width:46px;height:46px;border-radius:15px;background:linear-gradient(135deg,var(--purple),#8c7cf0);display:grid;place-items:center;color:white;font-size:21px;box-shadow:0 8px 18px #5b4bc433}
+    .brand small{display:block;color:var(--muted);font:700 10px Nunito;letter-spacing:1.5px;margin-top:4px}
+    .navlinks{display:flex;align-items:center;gap:25px;font-weight:800;font-size:14px;color:#46506a}
+    .navlinks a:hover{color:var(--purple)} .btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:999px;padding:13px 22px;font:900 14px Nunito;cursor:pointer;transition:.2s;gap:8px}
+    .btn-primary{background:var(--purple);color:white;box-shadow:0 8px 18px #5b4bc433}.btn-primary:hover{background:var(--purple-dark);transform:translateY(-2px)}
+    .btn-light{background:white;color:var(--purple);border:1px solid #e6e2ff}.btn-outline{border:1.5px solid #d8d3f6;color:var(--purple);background:transparent}
+    .menu-btn{display:none;border:0;background:#f0edff;color:var(--purple);font-size:24px;border-radius:12px;width:44px;height:44px}
+    .hero{padding:76px 0 68px;overflow:hidden;background:radial-gradient(circle at 83% 22%,#e9f7ff 0,transparent 26%),radial-gradient(circle at 10% 90%,#f2efff 0,transparent 30%)}
+    .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:45px}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;padding:7px 13px;background:#f0edff;color:var(--purple);border-radius:999px;font-size:12px;font-weight:900;letter-spacing:1px;text-transform:uppercase}
+    h1,h2,h3{font-family:Poppins,sans-serif;line-height:1.16;margin:0} h1{font-size:clamp(40px,5.2vw,66px);letter-spacing:-2px;margin:18px 0}
+    h1 span{color:var(--purple)} .hero-copy{font-size:18px;color:var(--muted);max-width:550px;margin:0 0 25px}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:12px}.hero-note{display:flex;gap:17px;flex-wrap:wrap;margin-top:28px;color:#536078;font-size:13px;font-weight:900}
+    .hero-note span{display:flex;align-items:center;gap:7px}.check{color:#24a879;font-size:17px}
+    .hero-art{min-height:390px;position:relative;display:grid;place-items:center}
+    .art-board{width:min(440px,100%);height:350px;border-radius:38px;background:linear-gradient(145deg,#dff4ff,#f0eaff);position:relative;box-shadow:var(--shadow);overflow:hidden}
+    .sun{position:absolute;width:95px;height:95px;border-radius:50%;background:var(--yellow);right:45px;top:35px}
+    .rainbow{position:absolute;width:250px;height:125px;border:18px solid #fff;border-bottom:0;border-radius:150px 150px 0 0;left:90px;top:90px;box-shadow:inset 0 0 0 12px #b8aef7}
+    .book{position:absolute;left:75px;bottom:48px;width:145px;height:105px;background:#fff;border-radius:13px 13px 8px 8px;transform:rotate(-8deg);box-shadow:0 12px 20px #4c4a7a22;border-bottom:9px solid #55b8f5}
+    .book:before{content:"ABC";position:absolute;inset:22px 0;text-align:center;font:900 30px Poppins;color:var(--purple)}
+    .pencil{position:absolute;width:20px;height:145px;background:#ffbd59;border-radius:9px;right:95px;bottom:35px;transform:rotate(35deg);box-shadow:inset -5px 0 #ed9e37}
+    .pencil:before{content:"";position:absolute;top:-13px;left:0;border-left:10px solid transparent;border-right:10px solid transparent;border-bottom:15px solid #f4d2a1}
+    .star{position:absolute;color:var(--purple);font-size:30px}.s1{left:38px;top:48px}.s2{right:35px;bottom:48px;color:#f0a62d}.s3{left:45%;bottom:25px;color:#55b8f5}
+    .float-tag{position:absolute;background:white;padding:12px 16px;border-radius:16px;box-shadow:var(--shadow);font-weight:900;font-size:13px}.tag-one{top:30px;left:-5px}.tag-two{right:-4px;bottom:35px}
+    .section{padding:78px 0}.section-head{text-align:center;max-width:690px;margin:0 auto 42px}.section-head p{color:var(--muted);margin:13px 0 0}.section-kicker{color:var(--purple);font-size:12px;font-weight:900;letter-spacing:1.8px;text-transform:uppercase}
+    h2{font-size:clamp(29px,3.5vw,42px);letter-spacing:-1px;margin-top:9px}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+    .about-visual{background:#f0edff;border-radius:30px;min-height:300px;display:grid;place-items:center;font-size:100px;position:relative}
+    .about-visual:after{content:"LEARN • CREATE • GROW";position:absolute;bottom:22px;font-size:12px;font-weight:900;letter-spacing:2px;color:var(--purple)}
+    .about-text p{color:var(--muted)}.mini-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:24px}
+    .mini-card{background:white;border:1px solid var(--line);border-radius:17px;padding:16px 12px;text-align:center;font-size:13px;font-weight:900;box-shadow:0 7px 20px #26204a08}.mini-card b{display:block;font-size:25px;margin-bottom:5px}
+    .structure{background:#f4f7ff}.structure-grid{display:grid;grid-template-columns:1fr 60px 1fr;align-items:center;gap:18px}
+    .learning-card{padding:30px;border-radius:26px;background:white;box-shadow:var(--shadow);min-height:260px;border:1px solid #eeedf8}
+    .learning-card.activity{background:#fff9e9}.learning-card .big{font-size:38px}.learning-card h3{font-size:22px;margin:12px 0 8px}.learning-card p{color:var(--muted);margin:0}.minutes{display:inline-block;margin-top:17px;padding:7px 13px;background:#eeeaff;color:var(--purple);border-radius:999px;font-size:12px;font-weight:900}
+    .plus{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:var(--yellow);font-size:30px;font-weight:900;margin:auto}
+    .team-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}.team-card{background:white;border:1px solid var(--line);padding:23px 15px;border-radius:22px;text-align:center;transition:.2s}.team-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+    .team-icon{width:64px;height:64px;margin:0 auto 13px;border-radius:20px;display:grid;place-items:center;font-size:31px;background:#f0edff}.team-card:nth-child(2) .team-icon{background:#e5f6ff}.team-card:nth-child(3) .team-icon{background:#fff4d8}.team-card:nth-child(4) .team-icon{background:#e4f8ee}.team-card:nth-child(5) .team-icon{background:#ffe9ef}
+    .team-card h3{font-size:16px}.team-card p{font-size:12px;color:var(--muted);font-weight:800;margin:7px 0 0}
+    .activities{background:#fff}.activity-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.activity-card{padding:22px;border-radius:22px;border:1px solid var(--line);background:var(--cream);min-height:160px}.activity-card .emoji{font-size:32px}.activity-card h3{font-size:16px;margin:12px 0 5px}.activity-card p{font-size:13px;color:var(--muted);margin:0}
+    .why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.why-card{background:white;border:1px solid var(--line);border-radius:20px;padding:22px}.why-card b{font:800 15px Poppins;display:block;margin:10px 0 5px}.why-card p{font-size:13px;color:var(--muted);margin:0}.why-card .emoji{font-size:27px}
+    .fee-band{background:linear-gradient(115deg,var(--purple-dark),var(--purple));color:white;border-radius:30px;padding:38px 42px;display:flex;align-items:center;justify-content:space-between;gap:25px;box-shadow:0 18px 40px #5144b333}.fee-band p{margin:8px 0 0;color:#e5e1ff}.fee{font:900 42px Poppins;white-space:nowrap}.fee small{font:700 13px Nunito;display:block;text-align:right;color:#e5e1ff}
+    .gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.gallery-tile{height:155px;border-radius:20px;display:grid;place-items:center;font-size:48px;background:#e9f6ff}.gallery-tile:nth-child(2){background:#fff1d4}.gallery-tile:nth-child(3){background:#eeeaff}.gallery-tile:nth-child(4){background:#e6f8ed}.gallery-caption{text-align:center;color:var(--muted);font-size:12px;font-weight:900;margin-top:8px}
+    .enquiry{background:#f4f7ff}.form-wrap{max-width:760px;margin:auto;background:white;padding:32px;border-radius:28px;box-shadow:var(--shadow)}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.field label{display:block;font-weight:900;font-size:13px;margin-bottom:7px}.field input,.field select,.field textarea{width:100%;padding:13px 14px;border:1px solid #e2e3ee;border-radius:12px;font:600 14px Nunito;background:#fff}.field textarea{min-height:100px;resize:vertical}.field.full{grid-column:1/-1}.form-note{font-size:12px;color:var(--muted);margin:13px 0 0}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.contact-card{padding:25px;border:1px solid var(--line);background:white;border-radius:22px}.contact-card h3{font-size:18px;margin-bottom:8px}.contact-card p{color:var(--muted);margin:0}.contact-icon{font-size:28px}
+    footer{background:#24233d;color:white;padding:48px 0 20px}.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:35px}.footer-brand p{color:#c9c8da;max-width:330px}.footer-title{font:800 14px Poppins;margin-bottom:13px}.footer-links{display:grid;gap:8px;color:#d0cee0;font-size:14px}.footer-links a:hover{color:var(--yellow)}.copyright{border-top:1px solid #ffffff22;margin-top:35px;padding-top:18px;text-align:center;color:#bcbacf;font-size:12px}
+    .whatsapp{position:fixed;right:20px;bottom:20px;z-index:40;background:#20b86a;color:white;padding:13px 18px;border-radius:999px;font-weight:900;box-shadow:0 10px 25px #20b86a55}
+    @media(max-width:900px){.navlinks{gap:13px;font-size:12px}.team-grid{grid-template-columns:repeat(3,1fr)}.activity-grid,.why-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:700px){.nav{height:68px}.menu-btn{display:block}.navlinks{display:none;position:absolute;top:68px;left:0;right:0;background:var(--cream);padding:18px 5%;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:15px}.navlinks.open{display:flex}.navlinks .btn{width:100%}.hero{padding:48px 0}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.hero-art{min-height:300px}.art-board{height:280px}.rainbow{transform:scale(.8);transform-origin:top left;left:55px}.book{left:48px;bottom:35px}.pencil{right:70px;bottom:25px}.section{padding:58px 0}.structure-grid{grid-template-columns:1fr;gap:13px}.plus{width:42px;height:42px}.team-grid{grid-template-columns:repeat(2,1fr)}.activity-grid,.why-grid,.gallery-grid{grid-template-columns:repeat(2,1fr)}.fee-band{padding:28px;display:block}.fee{margin-top:15px}.fee small{text-align:left}.footer-grid{grid-template-columns:1fr 1fr}.footer-brand{grid-column:1/-1}.form-wrap{padding:22px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}}
+    @media(max-width:390px){.team-grid{grid-template-columns:1fr 1fr}.hero-actions .btn{width:100%}.float-tag{font-size:11px}.tag-one{left:0}.tag-two{right:0}}
+  </style>
+</head>
+<body>
+  <div class="topbar">A MINI LEARNING ACADEMY • NURSERY TO CLASS 5</div>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="The Little Explorers home"><span class="logo">✦</span><span>THE LITTLE EXPLORERS<small>LEARN • EXPLORE • GROW</small></span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+      <nav class="navlinks" id="navLinks">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#programs">Learning</a><a href="#teams">Teams</a><a href="#activities">Activities</a><a href="#contact">Contact</a>
+        <a class="btn btn-primary" href="#enquiry">Enquire Now ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">✦ Welcome to TLE</span>
+          <h1>Little Minds.<br><span>Big Discoveries.</span></h1>
+          <p class="hero-copy">A friendly mini learning academy where children strengthen school learning, explore creativity and discover new skills through engaging activities.</p>
+          <div class="hero-actions"><a class="btn btn-primary" href="#programs">Explore Our Learning →</a><a class="btn btn-outline" href="#enquiry">Admission Enquiry</a></div>
+          <div class="hero-note"><span><b class="check">✓</b> Nursery to Class 5</span><span><b class="check">✓</b> Small batches</span><span><b class="check">✓</b> Learning + activities</span></div>
+        </div>
+        <div class="hero-art" aria-label="Decorative learning illustration">
+          <div class="float-tag tag-one">📚 Curious minds welcome!</div>
+          <div class="art-board"><div class="sun"></div><div class="rainbow"></div><div class="book"></div><div class="pencil"></div><span class="star s1">✦</span><span class="star s2">✦</span><span class="star s3">✧</span></div>
+          <div class="float-tag tag-two">🎨 Learn • Create • Grow</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-visual">📚🎨🧩</div>
+        <div class="about-text">
+          <span class="section-kicker">A little about us</span><h2>More Than Just Learning!</h2>
+          <p>The Little Explorers is a mini learning academy designed to make learning interesting, creative and enjoyable. We combine school-subject practice with engaging activities that encourage curiosity, confidence and creativity.</p>
+          <div class="mini-cards"><div class="mini-card"><b>📖</b>Academic Learning</div><div class="mini-card"><b>🎨</b>Creative Activities</div><div class="mini-card"><b>🧠</b>Brain Games</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section structure" id="programs">
+      <div class="container">
+        <div class="section-head"><span class="section-kicker">Our learning approach</span><h2>90 Minutes of Learning & Exploration</h2><p>A simple balance of school-subject learning and creative experiences.</p></div>
+        <div class="structure-grid">
+          <article class="learning-card"><div class="big">📚</div><h3>Academic Learning</h3><p>School-subject practice and age-appropriate learning support in English, Hindi, Mathematics and other subjects.</p><span class="minutes">45 MINUTES</span></article>
+          <div class="plus">+</div>
+          <article class="learning-card activity"><div class="big">🎨</div><h3>Creative Activities</h3><p>Children explore creativity, communication, movement, technology and problem-solving through activities.</p><span class="minutes">45 MINUTES</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="teams">
+      <div class="container">
+        <div class="section-head"><span class="section-kicker">Learning groups</span><h2>Our Learning Teams</h2><p>Children are grouped according to their learning stage and school class.</p></div>
+        <div class="team-grid">
+          <article class="team-card"><div class="team-icon">🐣</div><h3>Toddlers</h3><p>Pre-Nursery & Nursery</p></article>
+          <article class="team-card"><div class="team-icon">🌱</div><h3>Beginners</h3><p>LKG & UKG</p></article>
+          <article class="team-card"><div class="team-icon">🚀</div><h3>Explorers</h3><p>Class 1 & 2</p></article>
+          <article class="team-card"><div class="team-icon">⭐</div><h3>Achievers</h3><p>Class 3 & 4</p></article>
+          <article class="team-card"><div class="team-icon">🏆</div><h3>Champions</h3><p>Class 5</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section activities" id="activities">
+      <div class="container">
+        <div class="section-head"><span class="section-kicker">Beyond textbooks</span><h2>Discover Our Activities</h2><p>Fun and engaging opportunities to explore different interests and skills.</p></div>
+        <div class="activity-grid">
+          <article class="activity-card"><span class="emoji">💻</span><h3>Computer & Technology</h3><p>Age-appropriate digital learning and computer basics.</p></article>
+          <article class="activity-card"><span class="emoji">🎨</span><h3>Art & Craft</h3><p>Drawing, colouring, craft and creative expression.</p></article>
+          <article class="activity-card"><span class="emoji">💃</span><h3>Dance & Movement</h3><p>Movement, rhythm and joyful participation.</p></article>
+          <article class="activity-card"><span class="emoji">🎵</span><h3>Singing & Music</h3><p>Rhymes, songs and musical activities.</p></article>
+          <article class="activity-card"><span class="emoji">🧩</span><h3>Brain Games & Puzzles</h3><p>Mazes, patterns, puzzles and thinking games.</p></article>
+          <article class="activity-card"><span class="emoji">🗣️</span><h3>English & Communication</h3><p>Vocabulary, speaking practice and presentations.</p></article>
+          <article class="activity-card"><span class="emoji">🤖</span><h3>Coding & Robotics</h3><p>Introductory technology concepts where available.</p></article>
+          <article class="activity-card"><span class="emoji">🧘</span><h3>Yoga & Wellness</h3><p>Simple age-appropriate yoga and movement.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head"><span class="section-kicker">The TLE experience</span><h2>A Comfortable Place to Learn</h2></div>
+        <div class="why-grid">
+          <article class="why-card"><span class="emoji">👩‍🏫</span><b>Small Batches</b><p>A focused and comfortable group-learning environment.</p></article>
+          <article class="why-card"><span class="emoji">🌈</span><b>Activity-Based Learning</b><p>Learning experiences that go beyond routine worksheets.</p></article>
+          <article class="why-card"><span class="emoji">🌿</span><b>Clean & Ventilated Classes</b><p>A tidy and comfortable space for learning.</p></article>
+          <article class="why-card"><span class="emoji">💡</span><b>Affordable Learning</b><p>A simple monthly fee for the TLE learning programme.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="fee-band"><div><span class="section-kicker" style="color:#d8d1ff">Simple and transparent</span><h2 style="color:white">Learning Made Accessible</h2><p>Ask us about current batches and admission availability.</p></div><div class="fee">₹300 <small>per month*</small></div></div>
+        <p style="font-size:12px;color:var(--muted);margin:10px 4px">*Monthly fee shown as provided by the academy. Please confirm current fees and any additional charges before admission.</p>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section-head"><span class="section-kicker">Moments at TLE</span><h2>Our Little World</h2><p>Photos from classes, activities and celebrations can be added here.</p></div>
+        <div class="gallery-grid"><div><div class="gallery-tile">📚</div><div class="gallery-caption">Learning Time</div></div><div><div class="gallery-tile">🖍️</div><div class="gallery-caption">Art & Craft</div></div><div><div class="gallery-tile">🎤</div><div class="gallery-caption">Music & Expression</div></div><div><div class="gallery-tile">🎉</div><div class="gallery-caption">Special Days</div></div></div>
+      </div>
+    </section>
+
+    <section class="section enquiry" id="enquiry">
+      <div class="container">
+        <div class="section-head"><span class="section-kicker">Take the first step</span><h2>Admission Enquiry</h2><p>Share a few details and contact the academy to ask about available batches.</p></div>
+        <div class="form-wrap">
+          <form id="enquiryForm">
+            <div class="form-grid">
+              <div class="field"><label for="parent">Parent's name *</label><input id="parent" name="parent" required placeholder="Enter parent/guardian name"></div>
+              <div class="field"><label for="child">Child's name *</label><input id="child" name="child" required placeholder="Enter child's name"></div>
+              <div class="field"><label for="class">Current class *</label><select id="class" name="class" required><option value="">Select class</option><option>Pre-Nursery</option><option>Nursery</option><option>LKG</option><option>UKG</option><option>Class 1</option><option>Class 2</option><option>Class 3</option><option>Class 4</option><option>Class 5</option></select></div>
+              <div class="field"><label for="phone">Contact number *</label><input id="phone" name="phone" type="tel" required placeholder="Parent/guardian phone number"></div>
+              <div class="field full"><label for="message">Your message (optional)</label><textarea id="message" name="message" placeholder="Tell us what you would like to know"></textarea></div>
+              <div class="field full"><button class="btn btn-primary" type="submit">Send Enquiry via WhatsApp ↗</button><p class="form-note">This button opens WhatsApp with your enquiry details. The academy's WhatsApp number must be added in the website code before publishing.</p></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head"><span class="section-kicker">Find us</span><h2>Visit The Little Explorers</h2><p>We look forward to answering your questions.</p></div>
+        <div class="contact-grid">
+          <article class="contact-card"><div class="contact-icon">📍</div><h3>Our Location</h3><p>Arya Nagar, Moti Chowk, Khagaul, Patna, Bihar, India.</p><p style="margin-top:13px"><a class="btn btn-outline" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Arya+Nagar+Moti+Chowk+Khagaul+Patna">Open in Google Maps ↗</a></p></article>
+          <article class="contact-card"><div class="contact-icon">💬</div><h3>Contact & Enquiries</h3><p>For admission availability, timings and programme details, please contact the academy directly.</p><p style="margin-top:13px;font-size:13px"><b>Social links:</b> Add your official Instagram, Facebook and YouTube links before publishing.</p></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><a class="brand" href="#home" style="color:white"><span class="logo">✦</span><span>THE LITTLE EXPLORERS<small style="color:#c9c8da">LEARN • EXPLORE • GROW</small></span></a><p>A mini learning academy combining school-subject learning with creative activities for young learners.</p></div>
+        <div><div class="footer-title">Explore</div><div class="footer-links"><a href="#about">About TLE</a><a href="#programs">Learning Approach</a><a href="#teams">Our Teams</a><a href="#activities">Activities</a><a href="#gallery">Gallery</a></div></div>
+        <div><div class="footer-title">Get in Touch</div><div class="footer-links"><span>Arya Nagar, Moti Chowk</span><span>Khagaul, Patna, Bihar</span><a href="#enquiry">Admission Enquiry</a><a href="#contact">Location</a></div></div>
+      </div>
+      <div class="copyright">© <span id="year"></span> The Little Explorers. All rights reserved.</div>
+    </div>
+  </footer>
+  <a class="whatsapp" id="whatsappLink" href="#enquiry" aria-label="WhatsApp enquiry">WhatsApp Enquiry</a>
+  <script>
+    // IMPORTANT: Replace this with the academy's WhatsApp number, including country code, digits only.
+    const TLE_WHATSAPP_NUMBER = "91XXXXXXXXXX";
+    const menuBtn=document.getElementById('menuBtn'), navLinks=document.getElementById('navLinks');
+    menuBtn.addEventListener('click',()=>navLinks.classList.toggle('open'));
+    navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navLinks.classList.remove('open')));
+    document.getElementById('year').textContent=new Date().getFullYear();
+    function openWhatsApp(message){
+      if(TLE_WHATSAPP_NUMBER.includes('X')){alert('Before publishing, replace 91XXXXXXXXXX in the website code with the academy WhatsApp number (country code + number).');return;}
+      window.open('https://wa.me/'+TLE_WHATSAPP_NUMBER+'?text='+encodeURIComponent(message),'_blank','noopener');
+    }
+    document.getElementById('enquiryForm').addEventListener('submit',function(e){
+      e.preventDefault();
+      const d=new FormData(this);
+      const msg=`Hello The Little Explorers! I would like to enquire about admission.%0AParent: ${d.get('parent')}%0AChild: ${d.get('child')}%0ACurrent class: ${d.get('class')}%0AContact: ${d.get('phone')}%0AMessage: ${d.get('message')||'Not provided'}`;
+      openWhatsApp(decodeURIComponent(msg));
+    });
+    document.getElementById('whatsappLink').addEventListener('click',function(e){
+      e.preventDefault();openWhatsApp('Hello The Little Explorers! I would like to know more about the academy and admission.');
+    });
+  </script>
+</body>
+</html>
